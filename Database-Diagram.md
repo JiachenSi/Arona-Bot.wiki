@@ -1,3 +1,4 @@
+```mermaid
 erDiagram
     USERS {
         int id PK
@@ -59,3 +60,4 @@ erDiagram
     STUDENTS ||--o{ FAVOR_TITLES : "has"
     BANNERS ||--o{ BANNER_STUDENT : "features"
     STUDENTS ||--o{ BANNER_STUDENT : "appears on"
+```
